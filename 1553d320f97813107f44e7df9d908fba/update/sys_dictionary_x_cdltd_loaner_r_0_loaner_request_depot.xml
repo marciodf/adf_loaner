@@ -48,7 +48,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-11-25 01:46:10</sys_created_on>
-        <sys_id>e180a50935fc13107f442a14622ca011</sys_id>
         <sys_name>Depot</sys_name>
         <sys_package display_value="Loaner Request" source="x_cdltd_loaner_r_0">1553d320f97813107f44e7df9d908fba</sys_package>
         <sys_policy/>
